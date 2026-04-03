@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel AI",
+  "description": "Operational Dashboard for VisionGuard AI Terminal System - Real-time container intelligence and inspection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
